@@ -1,0 +1,31 @@
+product_id,name,category,description,price,brand,rating
+P001,Noise Cancelling Wireless Headphones,Electronics,"Over-ear wireless headphones with active noise cancellation and 40-hour battery",129.99,SoundWave,4.7
+P002,Travel Neck Pillow,Travel,"Memory foam travel pillow with washable cover for flights and trains",24.99,ComfortGo,4.3
+P003,Runners Smartwatch,Electronics,"Fitness smartwatch with GPS heart rate tracking and running analytics",189.99,ActivePro,4.6
+P004,Stainless Steel Water Bottle,Accessories,"Insulated reusable bottle that keeps drinks cold for 24 hours",29.99,HydraHome,4.5
+P005,Compact Bluetooth Speaker,Electronics,"Portable waterproof Bluetooth speaker with deep bass",59.99,SoundWave,4.4
+P006,Wireless Gaming Mouse,Electronics,"Lightweight wireless mouse with programmable buttons and RGB lighting",49.99,PixelForge,4.6
+P007,Mechanical Gaming Keyboard,Electronics,"Hot-swappable mechanical keyboard with tactile switches",89.99,PixelForge,4.8
+P008,USB-C Laptop Hub,Electronics,"7-in-1 USB-C hub with HDMI Ethernet SD card and USB ports",69.99,ConnectMax,4.5
+P009,Ergonomic Office Chair,Furniture,"Adjustable office chair with lumbar support and breathable mesh",249.99,ErgoSeat,4.7
+P010,Standing Desk Converter,Furniture,"Height-adjustable desk converter for sit and stand work",179.99,ErgoSeat,4.4
+P011,Cotton Fitted Sheet Set,Bedding,"Soft 400-thread-count cotton fitted sheet set for queen beds",54.99,CloudRest,4.5
+P012,Memory Foam Pillow,Bedding,"Contoured memory foam pillow for neck and back support",39.99,CloudRest,4.6
+P013,Minimalist Desk Lamp,Home,"LED desk lamp with dimming touch control and USB charging",34.99,HomeGlow,4.3
+P014,Nonstick Cookware Set,Kitchen,"Ten-piece aluminum cookware set with nonstick coating",119.99,ChefEasy,4.6
+P015,Electric Kettle,Kitchen,"Fast-boiling stainless steel electric kettle with auto shutoff",44.99,ChefEasy,4.5
+P016,Air Fryer Oven,Kitchen,"Digital air fryer oven with six preset cooking modes",99.99,ChefEasy,4.8
+P017,Espresso Machine,Kitchen,"Compact espresso machine with milk frother and removable tank",149.99,BrewCraft,4.7
+P018,Portable Espresso Maker,Travel,"Hand-powered portable espresso maker for camping and travel",39.99,BrewCraft,4.4
+P019,Canvas Laptop Backpack,Accessories,"Water-resistant laptop backpack with padded compartment",64.99,UrbanCarry,4.6
+P020,Rolling Carry-On Suitcase,Travel,"Lightweight hardshell carry-on with spinner wheels",79.99,RoamLite,4.5
+P021,Noise Cancelling Earbuds,Electronics,"True wireless earbuds with noise cancellation and wireless charging",89.99,SoundWave,4.7
+P022,Fitness Resistance Bands,Fitness,"Set of five resistance bands for strength and mobility training",19.99,MoveWell,4.4
+P023,Yoga Mat,Fitness,"Extra thick nonslip yoga mat with carrying strap",32.99,MoveWell,4.6
+P024,Adjustable Dumbbells,Fitness,"Pair of adjustable dumbbells for home strength workouts",159.99,StrongHome,4.8
+P025,Running Shoes,Fashion,"Lightweight breathable running shoes with cushioned soles",74.99,SpeedStep,4.5
+P026,Winter Insulated Jacket,Fashion,"Water-resistant insulated jacket for cold outdoor weather",119.99,NorthTrail,4.6
+P027,Leather Wallet,Accessories,"Slim leather bifold wallet with RFID protection",36.99,UrbanCarry,4.3
+P028,Smartphone Gimbal,Electronics,"Three-axis phone stabilizer for smooth mobile video",79.99,PixelForge,4.5
+P029,Digital Photo Frame,Electronics,"Wi-Fi photo frame for sharing family pictures",129.99,HomeGlow,4.4
+P030,Robot Vacuum Cleaner,Home,"Smart robot vacuum with scheduling and automatic charging",299.99,CleanBot,4.7
